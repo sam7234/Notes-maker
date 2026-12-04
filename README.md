@@ -31,8 +31,8 @@ flowchart LR
 
 | Video | Length | Result |
 |---|---|---|
-| [What is Retrieval-Augmented Generation (RAG)?](https://www.youtube.com/watch?v=T-D1OfcDW1M) | ~6 min | [N] sections |
-| [Data Structures and Algorithms Full Course](https://www.youtube.com/watch?v=CBYHwZcbD-s) | 4 h | [N] sections in about [M] minutes |
+| [What is Retrieval-Augmented Generation (RAG)?](https://www.youtube.com/watch?v=T-D1OfcDW1M) | ~1 min | 6 sections |
+| [Data Structures and Algorithms Full Course](https://www.youtube.com/watch?v=CBYHwZcbD-s) | 4 h | 21 sections in about 3 minutes |
 
 ## Samples
 
